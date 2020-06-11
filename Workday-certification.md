@@ -5,6 +5,7 @@ Therefore, individuals that are proficient in using such as software are very so
  
 For more information visit our Websit:
 [https://tscer.org/work-day/](https://tscer.org/work-day/)
+
 Contact relevant Texas School of Continuing Education & Recruitment branch / Email info@tscer.org
 13017 Jess Pirtle Blvd Suite 125 Sugarland TX 77478 - CALL : 832-240-1786
 4203 Woodcock Drive Suite 209 San Antonio TX, 78228 – CALL : 210-871-0678
